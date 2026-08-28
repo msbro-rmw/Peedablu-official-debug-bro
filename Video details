@@ -1,0 +1,19 @@
+GET https://api.penpencil.co/v3/video-stats/fetch-stats?userId=642684132c3e7400183eeb14&typeId=6a7ed7cfbc77195b6828becd%2C6a7ed7d0bc77195b6828bed7%2C6a7ed7d0bc77195b6828bee1%2C6a7ed7d0bc77195b6828beeb%2C6a7ed7d0bc77195b6828bef5%2C6a7ed7d0bc77195b6828bf09%2C6a7ed7d0bc77195b6828bf13%2C6a82d6bbedd5902f8000a26d%2C6a8bc2e6fe4fedf737fba68b 200
+
+Request Headers
+
+Content-Type: application/json
+client-type: WEB
+X-SDK-Version: 0.0.28
+client-version: 5.2.1
+Cache-Control: no-cache
+Pragma: no-cache
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODc1ODU5MjUsImV4cCI6MTc4ODE5MDcyNS43MjYsImRhdGEiOnsiX2lkIjoiNjQyNjg0MTMyYzNlNzQwMDE4M2VlYjE0IiwidXNlcm5hbWUiOiI4ODU4MzIzMTc0IiwiZmlyc3ROYW1lIjoic2hpa2hhIiwibGFzdE5hbWUiOiJTaW5naCIsIm9yZ2FuaXphdGlvbiI6eyJfaWQiOiI1ZWIzOTNlZTk1ZmFiNzQ2OGE3OWQxODkiLCJ3ZWJzaXRlIjoicGh5c2ljc3dhbGxhaC5jb20iLCJuYW1lIjoiUGh5c2ljc3dhbGxhaCJ9LCJyb2xlcyI6WyI1YjI3YmQ5NjU4NDJmOTUwYTc3OGM2ZWYiXSwiY291bnRyeUdyb3VwIjoiSU4iLCJvbmVSb2xlcyI6W10sInR5cGUiOiJVU0VSIn0sImp0aSI6ImJnQzNNV01rUm91cEJTbmJQV04zTVFfNjQyNjg0MTMyYzNlNzQwMDE4M2VlYjE0In0.hfprw0qq-uBYgJGmpfU6w9eTIFZQXEYZLTf_1uuUEvo
+randomId: a10400ad-2905-44c5-8983-0fa7d1ca66d6
+client-id: 5eb393ee95fab7468a79d189
+
+Response Headers
+
+content-type: application/json; charset=utf-8
+
+{"success":true,"message":"Video Details","data":[{"userId":"642684132c3e7400183eeb14","videoId":"NA","timeWatchedInSecTimestamp":246,"type":"class","typeId":"6a7ed7d0bc77195b6828bed7","videoLength":3923,"isComplete":false,"batchId":"6a71ab308afeef1b907294bd","batchSubjectId":"6a7b00dcf4774308cf49de75","programId":"","subjectId":"67ee15100f799bf94910e05c","chapterId":"6a7ed7c8ee07123e0427332b","topicId":"6a8572ccbee1a51bec68aaef","subTopicId":"","lastWatchedPointInSec":1,"modifiedAt":"2026-08-19T17:04:22.268Z"},{"userId":"642684132c3e7400183eeb14","videoId":"NA","timeWatchedInSecTimestamp":1,"type":"class","typeId":"6a7ed7d0bc77195b6828bef5","videoLength":0,"batchId":"6a71ab308afeef1b907294bd","batchSubjectId":"","programId":"","subjectId":"","chapterId":"","topicId":"","subTopicId":"","lastWatchedPointInSec":2,"modifiedAt":"2026-08-22T13:11:05.703Z"},{"userId":"642684132c3e7400183eeb14","videoId":"NA","timeWatchedInSecTimestamp":0,"type":"class","typeId":"6a7ed7d0bc77195b6828bf09","videoLength":9900,"isComplete":true,"batchId":"6a71ab308afeef1b907294bd","batchSubjectId":"6a7b00dcf4774308cf49de75","programId":"","subjectId":"6a479c471d1332c76f9fdb62","chapterId":"","topicId":"","subTopicId":"","lastWatchedPointInSec":3709,"modifiedAt":"2026-08-25T04:32:47.289Z"},{"userId":"642684132c3e7400183eeb14","videoId":"NA","timeWatchedInSecTimestamp":0,"type":"class","typeId":"6a8bc2e6fe4fedf737fba68b","videoLength":4481,"batchId":"6a71ab308afeef1b907294bd","batchSubjectId":"6a7b00dcf4774308cf49de75","programId":"","subjectId":"606efc4110580300119fbf96","chapterId":"6a7ed7c8ee07123e0427332b","topicId":"","subTopicId":"","lastWatchedPointInSec":1,"modifiedAt":"2026-08-24T13:55:50.448Z"},{"userId":"642684132c3e7400183eeb14","videoId":"NA","timeWatchedInSecTimestamp":9,"type":"class","typeId":"6a8bc2e6fe4fedf737fba68b","videoLength":4481,"batchId":"6a71ab308afeef1b907294bd","batchSubjectId":"6a7b00dcf4774308cf49de75","programId":"","subjectId":"69d396a3414f7f861b887a88","chapterId":"6a7ed7c8ee07123e0427332b","topicId":"","subTopicId":"","lastWatchedPointInSec":11,"modifiedAt":"2026-08-24T14:00:58.518Z"}],"paginate":{"limit":20}}

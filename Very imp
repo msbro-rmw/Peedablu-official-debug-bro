@@ -1,0 +1,19 @@
+POST https://faro-platform.penpencil.co/collect 202
+
+Request Data
+
+{"meta":{"sdk":{"version":"1.19.0"},"app":{"name":"pw-video-player","version":"3.2.15+a0aa78e2f2c2f435e4a221064cadb06cddc1bf9e","environment":"prod"},"user":{"id":"642684132c3e7400183eeb14","email":"","attributes":{"framework":"reactjs","app_type":"spa"}},"browser":{"name":"Chrome","version":"151.0.0.0","os":"Linux unknown","userAgent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36","language":"en-GB","mobile":false,"brands":[{"brand":"Not=A?Brand","version":"99"},{"brand":"Google Chrome","version":"151"},{"brand":"Chromium","version":"151"}],"viewportWidth":"980","viewportHeight":"1806"},"page":{"url":"https://www.pw.live/watch/?batchSlug=6a71ab308afeef1b907294bd&batchSubjectId=6a7b00dcf4774308cf49de75&subjectSlug=6a7b00dcf4774308cf49de75&topicSlug=all&scheduleId=6a7ed7d0bc77195b6828bf13&type=penpencilvdo&isPPJEnabled=true&entryPoint=BATCH_LECTURE_VIDEOS_6a7ed7d0bc77195b6828bf13&learn2Earn=true&parentId=6a71ab308afeef1b907294bd&vType=BATCHES&childId=6a7ed7d0bc77195b6828bf13&pollSessionId=1787890440759"},"session":{"id":"miToXtbZkr","overrides":{}}},"logs":[{"message":"Message from service worker: Fetch event is intercepting:  false https://d1d34p8vz63oiq.cloudfront.net/e773789b-a271-4018-a815-dd1ffe1857bb/dash/audio/6.mp4?Signature=IhaCNA4fVXyV4orHMeD1yrozRAYoaPUTh7yrSUEaB4akkJDYc-xwyMYUyhIrj4SbmhYDTRbf%7EZBTQQ-WMU9mfZgeVZxYXD%7E6ovXoeRQ9DoPpQmdtb8mWio40jUwx7ZqCVIIsqVIYwroPI0uhIsoQcyuU3W%7EXvyeJb5Qv3rzxkjFQvHyvMKe72RpusH4%7EA5LSuhk25lXZaUr8TWJtA1WuBvExpNQPAoUyYILLKi5Da4prswSd%7EMCO8JXZKxhCT4dgFwv2vDmcclysk5C-JUVXv0Mqg9YwuPtQSKfknbDz7BOUU3jTnx-p%7EdE18z9xOVEwS1R2W9N8SpjcTU20Zk%7Ep8A__&Key-Pair-Id=APKAXVKMENFCRKTG5XE2&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9kMWQzNHA4dno2M29pcS5jbG91ZGZyb250Lm5ldC9lNzczNzg5Yi1hMjcxLTQwMTgtYTgxNS1kZDFmZmUxODU3YmIvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc4NzkwNDgzOX0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxMjYxNTM4NjY4fX19XX0_","level":"log","timestamp":"2026-08-28T04:14:04.808Z"},{"message":"Message from service worker: Fetch event is intercepting:  false https://faro-platform.penpencil.co/collect","level":"log","timestamp":"2026-08-28T04:14:04.855Z"},{"message":"Message from service worker: Fetch event is intercepting:  false https://d1d34p8vz63oiq.cloudfront.net/e773789b-a271-4018-a815-dd1ffe1857bb/dash/audio/7.mp4?Signature=IhaCNA4fVXyV4orHMeD1yrozRAYoaPUTh7yrSUEaB4akkJDYc-xwyMYUyhIrj4SbmhYDTRbf%7EZBTQQ-WMU9mfZgeVZxYXD%7E6ovXoeRQ9DoPpQmdtb8mWio40jUwx7ZqCVIIsqVIYwroPI0uhIsoQcyuU3W%7EXvyeJb5Qv3rzxkjFQvHyvMKe72RpusH4%7EA5LSuhk25lXZaUr8TWJtA1WuBvExpNQPAoUyYILLKi5Da4prswSd%7EMCO8JXZKxhCT4dgFwv2vDmcclysk5C-JUVXv0Mqg9YwuPtQSKfknbDz7BOUU3jTnx-p%7EdE18z9xOVEwS1R2W9N8SpjcTU20Zk%7Ep8A__&Key-Pair-Id=APKAXVKMENFCRKTG5XE2&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9kMWQzNHA4dno2M29pcS5jbG91ZGZyb250Lm5ldC9lNzczNzg5Yi1hMjcxLTQwMTgtYTgxNS1kZDFmZmUxODU3YmIvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc4NzkwNDgzOX0sIkRhdGVHcmVhdGVyVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxMjYxNTM4NjY4fX19XX0_","level":"log","timestamp":"2026-08-28T04:14:04.883Z"}]}
+
+Request Headers
+
+Content-Type: application/json
+x-api-key: faro-prod-pw-key-zz1223
+x-faro-session-id: miToXtbZkr
+
+Response Headers
+
+content-length: 2
+content-type: text/plain; charset=utf-8
+
+ok
+

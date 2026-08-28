@@ -1,0 +1,20 @@
+GET https://api.penpencil.co/engagement/digital-books/v1/batches/6a71ab308afeef1b907294bd/mapping-status?subjectId=6a7b00dcf4774308cf49de75 200
+
+Request Headers
+
+Content-Type: application/json
+client-type: WEB
+X-SDK-Version: 0.0.28
+client-version: 5.2.1
+Cache-Control: no-cache
+Pragma: no-cache
+Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODc1ODU5MjUsImV4cCI6MTc4ODE5MDcyNS43MjYsImRhdGEiOnsiX2lkIjoiNjQyNjg0MTMyYzNlNzQwMDE4M2VlYjE0IiwidXNlcm5hbWUiOiI4ODU4MzIzMTc0IiwiZmlyc3ROYW1lIjoic2hpa2hhIiwibGFzdE5hbWUiOiJTaW5naCIsIm9yZ2FuaXphdGlvbiI6eyJfaWQiOiI1ZWIzOTNlZTk1ZmFiNzQ2OGE3OWQxODkiLCJ3ZWJzaXRlIjoicGh5c2ljc3dhbGxhaC5jb20iLCJuYW1lIjoiUGh5c2ljc3dhbGxhaCJ9LCJyb2xlcyI6WyI1YjI3YmQ5NjU4NDJmOTUwYTc3OGM2ZWYiXSwiY291bnRyeUdyb3VwIjoiSU4iLCJvbmVSb2xlcyI6W10sInR5cGUiOiJVU0VSIn0sImp0aSI6ImJnQzNNV01rUm91cEJTbmJQV04zTVFfNjQyNjg0MTMyYzNlNzQwMDE4M2VlYjE0In0.hfprw0qq-uBYgJGmpfU6w9eTIFZQXEYZLTf_1uuUEvo
+randomId: a10400ad-2905-44c5-8983-0fa7d1ca66d6
+client-id: 5eb393ee95fab7468a79d189
+
+Response Headers
+
+content-length: 118
+content-type: application/json; charset=utf-8
+
+{"success":true,"statusCode":200,"data":{"hasBatchMapping":false,"hasSubjectMapping":false,"hasChapterMapping":false}}
